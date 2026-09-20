@@ -78,8 +78,8 @@ const ResumeSection = () => {
 
             {/* Download */}
             <a
-              href="sarvesh_professional_resume.pdf"
-              download="sarvesh_professional_resume.pdf"
+              href="Sarvesh_Professional_Resume_v2.pdf"
+              download="Sarvesh_Professional_Resume_v2.pdf"
             >
               <Button variant="hero" size="xl">
                 <Download className="w-5 h-5" />
