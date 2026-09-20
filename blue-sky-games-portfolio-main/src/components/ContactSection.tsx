@@ -35,7 +35,7 @@ const socialLinks = [
   },
   {
     icon: Twitter,
-    href: '#',
+    href: 'https://x.com/sarveshcj7',
     label: 'Twitter',
   },
 ];
