@@ -19,6 +19,7 @@ import machaaiIcon from '@/assets/machaai-icon.jpeg';
 import ghostexamIcon from '@/assets/ghostexam-icon.png';
 import school3dExterior from '@/assets/school3d-exterior.png';
 import shark3dOpen from '@/assets/shark3d-open.png';
+import Environment from '@/assets/Environment.jpeg';
 
 // NEW EAGLE IMAGE
 import eagleModel from '@/assets/eagle-model.png';
@@ -128,6 +129,15 @@ const projects = [
     featured: false,
     type: 'game',
   },
+  {
+    title: '3D-Environment',
+    category: '3D • Environment',
+    description:
+      'A 3D environment created in Blender. I focused on creating a visually appealing and immersive space, exploring lighting, textures, and composition.',
+    image: Environment,
+    tags: ['Blender', '3D Modeling', 'Environment Art'],
+    videoUrl:'file:///C:/Users/sarve/Downloads/WhatsApp%20Video%202026-12-02%20at%208.11.43%20PM%20(1).mp4'
+  }
 ];
 
 const ProjectCard = ({

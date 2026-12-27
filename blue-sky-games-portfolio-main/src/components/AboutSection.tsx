@@ -17,7 +17,7 @@ const skills = [
   { name: 'Level Design', level: 'Strong' },
   { name: 'Unity', level: 'Strong' },
   { name: 'Python', level: 'Strong' },
-  { name: 'C#', level: 'Intermediate' },
+  { name: 'C#', level: 'Learning' },
   { name: 'Blender', level: 'Developing' },
   { name: 'Godot', level: 'Developing' },
   { name: 'Unreal Engine', level: 'Learning' },

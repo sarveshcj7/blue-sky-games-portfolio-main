@@ -8,6 +8,7 @@ import schoolExterior from '@/assets/school3d-exterior.png';
 import schoolInterior from '@/assets/school3d-interior.png';
 import sharkOpen from '@/assets/shark3d-open.png';
 import sharkSide from '@/assets/shark3d-side.png';
+import Environment from '@/assets/Environment.jpeg';
 
 export type PortfolioProject = {
   slug: string;
@@ -108,6 +109,24 @@ export const caseStudies: PortfolioProject[] = [
     solution: 'I prioritized the jaw, snout, fins, and side profile, checking the model from multiple views as I worked.',
     learning: 'I improved my understanding of silhouette, topology, and how character forms read from different camera angles.',
   },
+  {
+    slug: '3d-environment',
+    title: '3D Environment',
+    category: '3D Environment Design',
+    role: '3D Artist + Environment Designer',
+    tools: ['Blender', '3D Modeling', 'Environment Art'],
+    image: Environment,
+    gallery: [Environment],
+    summary: 'A 3D environment created in Blender, focusing on creating a visually appealing and immersive space.',
+    concept: 'The project explores lighting, textures, and composition to create an engaging environment.',
+    design: 'I focused on the layout, color palette, and visual storytelling to enhance the viewer’s experience.',
+    gameplay: 'The environment serves as a backdrop for potential gameplay scenarios and interactive experiences.',
+    worldDesign: 'The design incorporates natural elements, architectural features, and atmospheric effects to create depth.',
+    development: 'I utilized Blender’s modeling tools to create assets, set up lighting, and render the final scene.',
+    challenge: 'Balancing visual complexity with performance and ensuring the environment feels cohesive.',
+    solution: 'I optimized asset creation and used efficient texturing techniques to maintain performance while achieving visual fidelity.',
+    learning: 'I gained experience in environment design, lighting techniques, and creating immersive 3D spaces.',    
+  }
 ];
 
 export const games = [

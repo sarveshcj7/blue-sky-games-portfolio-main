@@ -5,6 +5,7 @@ import {
   Github,
   Linkedin,
   Twitter,
+  Instagram,
 } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { useState } from 'react';
@@ -37,6 +38,16 @@ const socialLinks = [
     icon: Twitter,
     href: 'https://x.com/sarveshcj7',
     label: 'Twitter',
+  },
+  {
+    icon: Instagram,
+    href: 'https://www.instagram.com/sparkstudio_offi?gwpx=MWdteHlsczVpYTZzNQ==',
+    label: 'Instagram',
+  },
+  {
+    icon: Mail,
+    href: 'sparkstudio077@gmail.com',
+    label: 'Email',
   },
 ];
 
